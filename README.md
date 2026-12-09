@@ -40,6 +40,9 @@ I enjoy <a href="https://deno.com/" target="_blank">Deno</a>, <a href="https://b
 <h3>Recent activity:</h3>
 
 <!--START_SECTION:activity-->
+1. 💪 Opened PR [#34736](https://github.com/raycast/extensions/pull/34736) in [raycast/extensions](https://github.com/raycast/extensions)
+2. 🗣 Commented on [#33777](https://github.com/raycast/extensions/pull/33777#issuecomment-7041589513) in [raycast/extensions](https://github.com/raycast/extensions)
+3. ❗ Opened issue [#37210](https://github.com/denoland/deno/issues/37210) in [denoland/deno](https://github.com/denoland/deno)
 <!--END_SECTION:activity-->
 
 <br />
