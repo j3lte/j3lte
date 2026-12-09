@@ -14,12 +14,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - uses: denoland/setup-deno@v2
+      - name: Recent activity
+        uses: jamesgeorge007/github-activity-readme@v0.5.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          deno-version: v2.7.4
-
-      - name: Update Readme
-        run: deno task run
+          COMMIT_MSG: "Update recent activity"
+          MAX_LINES: 5
 
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:

@@ -1,9 +1,0 @@
-{
-  "tasks": {
-    "run": "deno run -A scripts/run.ts"
-  },
-  "imports": {
-    "@std/fs": "jsr:@std/fs@^1.0.23",
-    "@std/path": "jsr:@std/path@^1.1.4"
-  }
-}

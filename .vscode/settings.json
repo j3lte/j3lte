@@ -3,7 +3,6 @@
   "deno.lint": true,
   "deno.unstable": true,
   "deno.cacheOnSave": true,
-  "deno.config": "./deno.json",
   "editor.detectIndentation": false,
   "editor.indentSize": 2,
   "[typescript]": {
