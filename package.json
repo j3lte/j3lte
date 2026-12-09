@@ -1,0 +1,13 @@
+{
+  "name": "j3lte",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "card": "bun scripts/card.ts",
+    "portrait": "bun scripts/portrait.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "sharp": "^0.35.6"
+  }
+}

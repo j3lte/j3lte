@@ -2,3 +2,4 @@
 repo
 .env
 .claude
+node_modules
