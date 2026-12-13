@@ -40,7 +40,7 @@ Docker and tinkering with my homelab.
 <h3>Recent activity:</h3>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#34736](https://github.com/raycast/extensions/pull/34736) in [raycast/extensions](https://github.com/raycast/extensions)
-2. 💪 Opened PR [#34736](https://github.com/raycast/extensions/pull/34736) in [raycast/extensions](https://github.com/raycast/extensions)
-3. 🗣 Commented on [#33777](https://github.com/raycast/extensions/pull/33777#issuecomment-7041589513) in [raycast/extensions](https://github.com/raycast/extensions)
+1. 💪 Opened PR [#34054](https://github.com/immich-app/immich/pull/34054) in [immich-app/immich](https://github.com/immich-app/immich)
+2. 🗣 Commented on [#33090](https://github.com/immich-app/immich/issues/33090#issuecomment-7652307791) in [immich-app/immich](https://github.com/immich-app/immich)
+3. 🗣 Commented on [#33090](https://github.com/immich-app/immich/issues/33090#issuecomment-7651426191) in [immich-app/immich](https://github.com/immich-app/immich)
 <!--END_SECTION:activity-->
