@@ -40,7 +40,7 @@ Docker and tinkering with my homelab.
 <h3>Recent activity:</h3>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#176](https://github.com/j3lte/dutch-data/issues/176) in [j3lte/dutch-data](https://github.com/j3lte/dutch-data)
-2. ❗ Opened issue [#176](https://github.com/j3lte/dutch-data/issues/176) in [j3lte/dutch-data](https://github.com/j3lte/dutch-data)
-3. ℹ️ Labeled issue [#175](https://github.com/j3lte/dutch-data/issues/175) in [j3lte/dutch-data](https://github.com/j3lte/dutch-data)
+1. 🎉 Merged PR [#193](https://github.com/j3lte/dutch-data/pull/193) in [j3lte/dutch-data](https://github.com/j3lte/dutch-data)
+2. 💪 Opened PR [#193](https://github.com/j3lte/dutch-data/pull/193) in [j3lte/dutch-data](https://github.com/j3lte/dutch-data)
+3. 🎉 Merged PR [#192](https://github.com/j3lte/dutch-data/pull/192) in [j3lte/dutch-data](https://github.com/j3lte/dutch-data)
 <!--END_SECTION:activity-->
